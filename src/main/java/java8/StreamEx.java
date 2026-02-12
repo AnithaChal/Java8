@@ -10,12 +10,12 @@ public class StreamEx {
     public static void main(String[] args) {
         List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5, 3);
 
-        // Stream : Starts the stream from collection :: Stream is to process the elements from the collection in an efficient way
-//        numbers.stream()
-//                .filter(n -> n>4)   // Intermediate Operation
-//                .forEach(System.out::println); // Terminal Operation
-//
-//    }
+//         Stream : Starts the stream from collection :: Stream is to process the elements from the collection in an efficient way
+        numbers.stream()
+                .filter(n -> n>4)   // Intermediate Operation
+                .forEach(System.out::println); // Terminal Operation
+
+    }
 
 //        // map is to transform the elements
 //        numbers.stream()
@@ -91,9 +91,8 @@ public class StreamEx {
 
         // ........... Pareller Thread : Executes in multiple thread but order not guaranteed.
 
-                    numbers.parallelStream()
-                            .forEach(System.out::println);
-
+//                    numbers.parallelStream()
+//                            .forEach(System.out::println);
 
     }
 }
